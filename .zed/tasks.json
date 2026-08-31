@@ -1,0 +1,7 @@
+[
+  {
+    "label": "MicBus",
+    "command": "cargo run",
+    "env": { "RUST_BACKTRACE": "1" },
+  },
+]

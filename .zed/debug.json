@@ -1,0 +1,8 @@
+[
+  {
+    "label": "Debug MicBus",
+    "adapter": "CodeLLDB",
+    "build": { "command": "cargo", "args": ["build"] },
+    "sourceLanguages": ["rust"],
+  },
+]

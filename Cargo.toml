@@ -1,0 +1,27 @@
+[package]
+default-run = "micbus"
+edition = "2024"
+name = "micbus"
+version = "0.1.0"
+
+[lib]
+crate-type = ["rlib", "staticlib"]
+name = "micbus"
+
+[workspace]
+resolver = "3"
+
+[dependencies]
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+tokio = { version = "1.53", features = ["macros", "rt-multi-thread"] }
+
+hilen = { git = "https://github.com/hilen/hilen.git", rev = "a91c5b3401baa67bc819271a22cc60f8fa95fba4" }
+#hilen = { path = "../../hilen/hilen" }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+cpal = "0.18"
+ringbuf = "0.5"
+
+[build-dependencies]
+plat = "0.9"
