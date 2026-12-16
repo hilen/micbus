@@ -1785,7 +1785,7 @@ checksum = "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70"
 [[package]]
 name = "hilen"
 version = "0.1.0"
-source = "git+https://github.com/hilen/hilen.git?rev=a91c5b3401baa67bc819271a22cc60f8fa95fba4#a91c5b3401baa67bc819271a22cc60f8fa95fba4"
+source = "git+https://github.com/hilen/test-engine?rev=df189a43d7018ea0095f0145006ea81ee34974c7#df189a43d7018ea0095f0145006ea81ee34974c7"
 dependencies = [
  "android_logger",
  "anyhow",
@@ -3779,7 +3779,7 @@ dependencies = [
 [[package]]
 name = "plat"
 version = "0.10.0"
-source = "git+https://github.com/hilen/hilen.git?rev=a91c5b3401baa67bc819271a22cc60f8fa95fba4#a91c5b3401baa67bc819271a22cc60f8fa95fba4"
+source = "git+https://github.com/hilen/test-engine?rev=df189a43d7018ea0095f0145006ea81ee34974c7#df189a43d7018ea0095f0145006ea81ee34974c7"
 dependencies = [
  "cfg_aliases",
 ]
@@ -5739,7 +5739,7 @@ checksum = "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20"
 [[package]]
 name = "ui-proc"
 version = "0.1.0"
-source = "git+https://github.com/hilen/hilen.git?rev=a91c5b3401baa67bc819271a22cc60f8fa95fba4#a91c5b3401baa67bc819271a22cc60f8fa95fba4"
+source = "git+https://github.com/hilen/test-engine?rev=df189a43d7018ea0095f0145006ea81ee34974c7#df189a43d7018ea0095f0145006ea81ee34974c7"
 dependencies = [
  "parking_lot",
  "quote",

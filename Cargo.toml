@@ -16,8 +16,8 @@ anyhow = "1.0"
 serde = { version = "1.0", features = ["derive"] }
 tokio = { version = "1.53", features = ["macros", "rt-multi-thread"] }
 
-hilen = { git = "https://github.com/hilen/hilen.git", rev = "a91c5b3401baa67bc819271a22cc60f8fa95fba4" }
-#hilen = { path = "../../hilen/hilen" }
+hilen = { git = "https://github.com/hilen/test-engine", rev = "df189a43d7018ea0095f0145006ea81ee34974c7" }
+#hilen = { path = "../../test-engine/hilen" }
 
 [target.'cfg(target_os = "macos")'.dependencies]
 cpal = "0.18"

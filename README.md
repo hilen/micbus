@@ -5,7 +5,7 @@ like Preply or Zoom picks "MicBus 2ch" as its mic and hears the mix, for example
 a guitar interface and a voice mic at the same time. Each mic also has a monitor
 toggle, so you can hear yourself through the default output.
 
-Built on the [hilen](https://github.com/hilen/hilen) engine. The UI is one
+Built on the [hilen](https://github.com/hilen/test-engine) engine. The UI is one
 skeuomorphic patch board: an IN panel with a row per microphone and an OUT panel
 with one socket per row, standing for the virtual device.
 
